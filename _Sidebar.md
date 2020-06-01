@@ -1,6 +1,7 @@
 **wiki**
 * [HOME](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/blob/master/DFDDiagram1.jpg?raw=true);
-### ## **UML Diagrams**
+## **UML Diagrams**
 * [sequence diagram](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/Sequence-diagram)
 * [usecase diagram](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/usecase-diagram)
 * [dataflow diagram](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/Data-flow-diagram)
+## **WireFrame**

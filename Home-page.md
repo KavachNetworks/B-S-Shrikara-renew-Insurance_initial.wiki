@@ -1,0 +1,1 @@
+![home page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/blob/master/homepage1.png?raw=true)

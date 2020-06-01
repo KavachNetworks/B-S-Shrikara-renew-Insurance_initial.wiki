@@ -1,0 +1,1 @@
+https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/blob/master/adminpage1.png?raw=true

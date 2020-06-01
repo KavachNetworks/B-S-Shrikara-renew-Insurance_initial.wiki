@@ -10,3 +10,4 @@
 * [home page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/Home-page)
 * [admin page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/Admin-home-page)
 * [help page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/help-page)
+* [reply page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/reply-page)

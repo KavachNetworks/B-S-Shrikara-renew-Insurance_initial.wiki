@@ -6,3 +6,4 @@
 * [dataflow diagram](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/Data-flow-diagram)
 ## **WireFrame**
 * [login page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/login-page)
+* [signup page](https://github.com/KavachNetworks/B-S-Shrikara-renew-Insurance_initial/wiki/signup-page)

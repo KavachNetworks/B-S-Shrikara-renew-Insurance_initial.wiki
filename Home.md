@@ -8,3 +8,6 @@ customer can list all the policies under his name and admin can view all policie
 customer can renew the policy under his name in the same way admin can renew policies of customer by entering policy id
 ## help
 customers can put their issues to admin and admin can response them back
+# Additional features required
+## security
+app need to focus on security issues

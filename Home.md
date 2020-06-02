@@ -11,3 +11,5 @@ customers can put their issues to admin and admin can response them back
 # Additional features required
 ## security
 app need to focus on security issues
+# wireframe review
+first page is login page where customer can login,in case if they don't have an Account they can register.Home page contains the options like listing thier policies and renew the policies under thier name,they can pull thier queries to Admin under help section
